@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { min-width: 320px; margin: 0; background: #090a0b; color: #f2f4f1; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  ::selection { color: #160e0e; background: #e77b7b; }
+  a:focus-visible { outline: 2px solid #e77b7b; outline-offset: 4px; border-radius: 3px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }
+}
